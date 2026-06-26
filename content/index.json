@@ -1,0 +1,114 @@
+[
+  {
+    "id": "agent-skills",
+    "name": "Agent Skills",
+    "useCase": {
+      "id": "engineering",
+      "label": "开发工程"
+    },
+    "sourceUrl": "https://github.com/addyosmani/agent-skills",
+    "portraitImage": "/portraits/agent-skills.png",
+    "renown": {
+      "tier": "大师级",
+      "note": "高星且方法论完整，把工程生命周期拆成可执行 Skill，是 Agent 工程流程类的重要参照。"
+    }
+  },
+  {
+    "id": "cheat-on-content",
+    "name": "cheat-on-content",
+    "useCase": {
+      "id": "content-expression",
+      "label": "内容表达"
+    },
+    "sourceUrl": "https://github.com/XBuilderLAB/cheat-on-content",
+    "portraitImage": "/portraits/cheat-on-content.png",
+    "renown": {
+      "tier": "大师级",
+      "note": "传播度高、方法论完整，且把内容创作从灵感工具推进到可校准运营循环，已经具备清楚的参照价值。"
+    }
+  },
+  {
+    "id": "dbskill",
+    "name": "dbskill",
+    "useCase": {
+      "id": "business-diagnosis",
+      "label": "商业诊断"
+    },
+    "sourceUrl": null,
+    "portraitImage": "/portraits/dbskill.png"
+  },
+  {
+    "id": "dev-browser",
+    "name": "dev-browser",
+    "useCase": {
+      "id": "automation-tooling",
+      "label": "自动化工具"
+    },
+    "sourceUrl": "https://github.com/SawyerHood/dev-browser",
+    "portraitImage": "/portraits/dev-browser.png",
+    "renown": {
+      "tier": "名匠级",
+      "note": "单体能力边界清楚，沙箱浏览器自动化气质鲜明，适合和通用浏览器工具类 Skill 对照收藏。"
+    }
+  },
+  {
+    "id": "frontend-design",
+    "name": "frontend-design",
+    "useCase": {
+      "id": "frontend-design",
+      "label": "前端设计"
+    },
+    "sourceUrl": null,
+    "portraitImage": "/portraits/frontend-design.png"
+  },
+  {
+    "id": "humanizer-zh",
+    "name": "humanizer-zh",
+    "useCase": {
+      "id": "content-expression",
+      "label": "内容表达"
+    },
+    "sourceUrl": "https://github.com/op7418/Humanizer-zh",
+    "portraitImage": "/portraits/humanizer-zh.png"
+  },
+  {
+    "id": "skill-portrait",
+    "name": "skill-portrait",
+    "useCase": {
+      "id": "dossier-analysis",
+      "label": "档案分析"
+    },
+    "sourceUrl": null,
+    "portraitImage": "/portraits/skill-portrait.png"
+  },
+  {
+    "id": "superpowers",
+    "name": "Superpowers",
+    "useCase": {
+      "id": "engineering",
+      "label": "开发工程"
+    },
+    "sourceUrl": "https://github.com/obra/superpowers",
+    "portraitImage": "/portraits/superpowers.png"
+  },
+  {
+    "id": "taste-skill",
+    "name": "design-taste-frontend",
+    "useCase": {
+      "id": "frontend-design",
+      "label": "前端设计"
+    },
+    "sourceUrl": "https://github.com/Leonxlnx/taste-skill",
+    "portraitImage": "/portraits/taste-skill.png"
+  },
+  {
+    "id": "ui-ux-pro-max",
+    "name": "ui-ux-pro-max",
+    "useCase": {
+      "id": "frontend-design",
+      "label": "前端设计"
+    },
+    "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "portraitImage": "/portraits/ui-ux-pro-max.png"
+  }
+]

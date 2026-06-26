@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Serif SC", "Playfair Display", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-serif: "Playfair Display", "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-xs: 0.875rem; /* 14px - minimum size requested */
+  --text-sm: 1rem;     /* 16px */
+  --text-base: 1.125rem; /* 18px */
+  --text-lg: 1.25rem;  /* 20px */
+  --text-xl: 1.5rem;   /* 24px */
+  --text-2xl: 1.875rem; /* 30px */
+  --text-3xl: 2.25rem; /* 36px */
+  --text-4xl: 3rem;    /* 48px */
+  --text-5xl: 3.75rem; /* 60px */
+}
+
+/* Global compact/tight typography overrides for better readability */
+body {
+  font-size: 1rem; /* 16px default */
+  line-height: 1.45; /* compact and cozy */
+  letter-spacing: -0.015em; /* tightly packed */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2 !important;
+  letter-spacing: -0.025em !important;
+}
+
+p, li, span, button, input, textarea {
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.dossier-detail p,
+.dossier-detail li {
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+.dossier-detail,
+.dossier-detail button,
+.dossier-detail input,
+.dossier-detail textarea,
+.dossier-detail select {
+  font-family: "Playfair Display", "Noto Serif SC", "Songti SC", STSong, SimSun, Georgia, serif;
+}
+
+.dossier-detail .font-mono,
+.dossier-detail .font-sans,
+.dossier-detail .font-serif {
+  font-family: "Playfair Display", "Noto Serif SC", "Songti SC", STSong, SimSun, Georgia, serif;
+}
+
+.dossier-detail .font-serif {
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+.gallery-hall,
+.gallery-hall button {
+  font-family: "Playfair Display", "Noto Serif SC", "Songti SC", STSong, SimSun, Georgia, serif;
+}
+
+.gallery-hall .font-mono,
+.gallery-hall .font-sans,
+.gallery-hall .font-serif {
+  font-family: "Playfair Display", "Noto Serif SC", "Songti SC", STSong, SimSun, Georgia, serif;
+}
+
+.dossier-detail h4.text-xs,
+.dossier-detail h4 .text-xs,
+.dossier-detail span.text-xs.uppercase,
+.dossier-detail .text-xs.font-mono.uppercase {
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+/* Restrict tracking classes from over-stretching text and making it hard to read */
+.tracking-widest {
+  letter-spacing: 0.08em !important;
+}
+.tracking-wider {
+  letter-spacing: 0.04em !important;
+}
+.tracking-wide {
+  letter-spacing: 0.01em !important;
+}
+
+/* Custom premium scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060708;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c1e22;
+  border-radius: 4px;
+  border: 1px solid #242017;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A880;
+}
+
+/* Custom fade keyframe transitions */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

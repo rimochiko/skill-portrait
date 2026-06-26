@@ -1,0 +1,6 @@
+{
+  "name": "Master Dossier Gallery",
+  "description": "An elegant, modern minimalist art gallery showcasing dossiers of master engineers and AI agents, set in a luxurious gold and charcoal aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
